@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Functional Foods & Nutraceuticals — Mindmap</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="lr"></div><div class="lt">Building Mindmap</div></div>
+<div id="app">
+<div id="toolbar">
+<h1><span class="brand-dot"></span>Functional Foods & Nutraceuticals</h1>
+<span class="hint">Scroll zoom · Drag pan · Click toggle</span>
+<div class="btn-group">
+<button class="btn primary" onclick="downloadSVG()">SVG</button>
+<button class="btn primary" onclick="downloadPNG()">PNG</button>
+<button class="btn primary" onclick="window.print()">PDF</button>
+<button class="btn" onclick="resetView()">Reset</button>
+<button class="btn" onclick="expandAll()">Expand</button>
+<button class="btn" onclick="collapseAll()">Collapse</button>
+</div>
+</div>
+<div id="svg-wrap">
+<svg id="mindmap" viewBox="-1200 -900 2400 1800" preserveAspectRatio="xMidYMid meet">
+<defs>
+<filter id="glow-root" x="-50%" y="-50%" w="200%" h="200%"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow-hb" x="-50%" y="-50%" w="200%" h="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow-nt" x="-50%" y="-50%" w="200%" h="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow-fs" x="-50%" y="-50%" w="200%" h="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow-ap" x="-50%" y="-50%" w="200%" h="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow-et" x="-50%" y="-50%" w="200%" h="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<radialGradient id="grad-root" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#c084fc"/><stop offset="60%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#4c1d95"/></radialGradient>
+</defs>
+<g id="bg-grid" opacity="0.035"><pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M 50 0 L 0 0 0 50" fill="none" stroke="#94a3b8" stroke-width="0.6"/></pattern><rect x="-1200" y="-900" width="2400" height="1800" fill="url(#grid)"/></g>
+<g id="zoom-layer"><g id="links-layer"></g><g id="nodes-layer"></g></g>
+</svg>
+<div id="legend">
+<h4>Branches</h4>
+<div class="leg-item"><div class="leg-dot" style="background:#10b981;box-shadow:0 0 6px #10b981"></div>Health Benefits</div>
+<div class="leg-item"><div class="leg-dot" style="background:#22d3ee;box-shadow:0 0 6px #22d3ee"></div>Nutrient Types</div>
+<div class="leg-item"><div class="leg-dot" style="background:#fbbf24;box-shadow:0 0 6px #fbbf24"></div>Food Sources</div>
+<div class="leg-item"><div class="leg-dot" style="background:#a78bfa;box-shadow:0 0 6px #a78bfa"></div>Applications</div>
+<div class="leg-item"><div class="leg-dot" style="background:#f472b6;box-shadow:0 0 6px #f472b6"></div>Future Frontiers</div>
+</div>
+<div id="info"><h3 id="i-t">Node</h3><p id="i-d">Description</p><div class="tags" id="i-tags"></div></div>
+</div>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
